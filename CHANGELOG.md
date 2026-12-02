@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/shigechika/cloudarmor-mcp/compare/v0.8.0...v0.8.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#46](https://github.com/shigechika/cloudarmor-mcp/issues/46)) ([1fac384](https://github.com/shigechika/cloudarmor-mcp/commit/1fac384d4bff2c357ba0ebf5c6e17d49062b49c6))
+
 ## [0.8.0](https://github.com/shigechika/cloudarmor-mcp/compare/v0.7.0...v0.8.0) (2026-11-14)
 
 
